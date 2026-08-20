@@ -3,12 +3,6 @@
 Detects whether a URL is legitimate or malicious (phishing) using an
 XGBoost classifier trained on 11 lexical/service-based URL features.
 
-This is based on the original project by Saurabh Naik
-([source](https://github.com/saurabhznaikz/phishing_domain_detection_mlproject),
-via [Krish Naik's Grand Complete Data Science Materials](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials)).
-I didn't just deploy it as-is — I traced through the actual pipeline,
-verified it end-to-end against the real dataset, and found two real bugs
-in the production prediction code (details below).
 
 ## What's actually in this repo
 
